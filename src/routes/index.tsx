@@ -6,7 +6,7 @@ import { FindingBoard, FlowRail, HeroSequence } from "@/components/audri-sequenc
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AudRI | Claims Governance system for P&C carriers" },
+      { title: "Audri | Claims Governance System for Insurance Industry" },
       { name: "description", content: "Same testing scope. Fewer hours. AudRI turns claims SOPs into expert-approved rules, checks closed claim files, and shows the reasoning behind each finding." },
       { property: "og:title", content: "AudRI | Claims Governance system for P&C carriers" },
       { property: "og:description", content: "Same testing scope. Fewer hours. Expert-approved rules, closed-file testing, and findings your team confirms." },

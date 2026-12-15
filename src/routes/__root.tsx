@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "AudRI | Claims Governance system for P&C carriers" },
+      { title: "Audri | Claims Governance System for Insurance Industry" },
       { name: "description", content: "Same testing scope. Fewer hours. AudRI helps claims audit and QA teams test closed claim files against expert-approved SOP rules." },
       { name: "author", content: "AudRI" },
       { property: "og:title", content: "AudRI | Claims Governance system for P&C carriers" },
