@@ -4,9 +4,15 @@
 
 # Build outputs
 dist/
+dist-ssr/
 build/
 *.dist
 .vercel-static/
+.output/
+.vinxi/
+.nitro/
+.tanstack/
+.vercel/
 
 # Environment variables
 .env

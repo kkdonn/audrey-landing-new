@@ -1,7 +1,4 @@
 {
-  "framework": null,
-  "installCommand": "echo skipping-install",
-  "buildCommand": "mkdir -p .vercel-static && cp AudRILandingDecGovern/index.html .vercel-static/index.html && echo 'PRODUCTION 2026-09-02: AudRILandingDecGovern/index.html — Decision Governance for Claims'",
-  "outputDirectory": ".vercel-static",
-  "cleanUrls": true
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "tanstack-start"
 }
