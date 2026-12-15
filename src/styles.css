@@ -383,6 +383,8 @@ dt { color: var(--muted-foreground); } dd { margin: 0; }
 .wordmark { font-family: var(--font-sans); font-weight: 800; letter-spacing: -1px; }
 .wordmark > span:first-child { font-family: inherit; font-weight: 800; color: var(--primary); }
 .site-header .wordmark, .site-header .menu-button { color: var(--paper); }
+.site-header .wordmark { align-items: center; line-height: 0; }
+.brand-logo { height: 60px; width: auto; display: block; border-radius: 10px; }
 .wordmark-dot { background: var(--primary); }
 .desktop-nav a, .mobile-nav a { color: var(--paper-soft); font-weight: 500; }
 .desktop-nav a:hover { color: var(--paper); }
@@ -449,6 +451,7 @@ h2 { font-weight: 800; line-height: 1.08; letter-spacing: -1.5px; }
 @media (max-width: 1000px) { .hero::before { inset-inline: -32px; } .hero { gap: 28px; } }
 @media (max-width: 760px) {
   .header-inner { height: 72px; }
+  .brand-logo { height: 52px; }
   .button-small { padding: 10px 12px; }
   .hero { padding-block: 60px 56px; gap: 36px; }
   .hero::before { inset-inline: -20px; }

@@ -78,7 +78,7 @@ function Index() {
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site-header">
         <div className="container header-inner">
-          <a className="wordmark" href="#" aria-label="AudRI home">Aud<span>RI</span><span className="wordmark-dot" /></a>
+          <a className="wordmark" href="#" aria-label="AudRI home"><img className="brand-logo" src="/audri-logo.png" alt="" /></a>
           <nav className="desktop-nav" aria-label="Main navigation">
             {navLinks.map((link) => <a href={link.href} key={link.href}>{link.label}</a>)}
           </nav>
