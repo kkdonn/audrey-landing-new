@@ -1,4 +1,4 @@
-import { FileSearch, FileText, FolderCheck, ListChecks, Pause, Play, ShieldCheck, UserCheck } from "lucide-react";
+import { FileSearch, FileText, FolderCheck, ListChecks, ShieldCheck, UserCheck } from "lucide-react";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 
 const sopExcerpt = "“Make initial contact with the claimant by the end of the business day following receipt of the first notice of loss.”";
@@ -37,7 +37,6 @@ export function HeroSequence() {
   const elapsed = useRef(holdFrom);
   const [state, setState] = useState<LoopState>(staticState);
   const [motionOk, setMotionOk] = useState(false);
-  const [playing, setPlaying] = useState(true);
   const [inView, setInView] = useState(false);
   const [tabVisible, setTabVisible] = useState(true);
 
@@ -60,7 +59,7 @@ export function HeroSequence() {
     };
   }, []);
 
-  const running = motionOk && playing && inView && tabVisible;
+  const running = motionOk && inView && tabVisible;
   useEffect(() => {
     if (!running) return;
     const id = window.setInterval(() => {
@@ -108,9 +107,6 @@ export function HeroSequence() {
       </div>
       <div className="preview-footer">
         <span className="loop-dots" aria-hidden="true">{findings.map((finding, index) => <span className={index === state.index ? `loop-dot ${finding.key} is-current` : "loop-dot"} key={finding.key} />)}</span>
-        <button type="button" className="replay-button" onClick={() => setPlaying((value) => !value)} aria-label={playing ? "Pause the example" : "Play the example"}>
-          {playing ? <Pause size={14} /> : <Play size={14} />} {playing ? "Pause" : "Play"}
-        </button>
       </div>
     </div>
   );

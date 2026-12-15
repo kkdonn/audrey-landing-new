@@ -531,14 +531,10 @@ mark { --mark-bg: color-mix(in oklab, var(--primary) 24%, var(--card)); backgrou
 .preview-reviewer { display: flex; align-items: center; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--night-border); color: var(--accent); font-size: 14px; line-height: 1.4; }
 .preview-reviewer svg, .reviewer svg { flex-shrink: 0; }
 .process-preview .result-fail { color: var(--fail-on-night); background: color-mix(in oklab, var(--fail) 40%, var(--night-card)); }
-.preview-footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; }
+.preview-footer { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
 .preview-caption { margin: 0; text-align: left; }
-.replay-button { display: inline-flex; align-items: center; gap: 7px; flex-shrink: 0; font: inherit; font-size: 14px; font-weight: 600; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--night-border); background: transparent; color: var(--paper); cursor: pointer; }
-.replay-button:hover { border-color: var(--accent); color: var(--accent); }
 .reviewer { justify-content: space-between; gap: 14px; }
 .reviewer-line { display: flex; align-items: center; gap: 9px; }
-.finding-card .replay-button { color: var(--ink); border-color: var(--border); }
-.finding-card .replay-button:hover { color: var(--teal); border-color: var(--teal); }
 .result-field p { flex-wrap: wrap; }
 
 /* Why it matters now. */
@@ -614,8 +610,6 @@ mark { --mark-bg: color-mix(in oklab, var(--primary) 24%, var(--card)); backgrou
   .audri-page[data-ready="true"] .flow:not(.is-visible) .flow-line { transform: scaleY(0); }
   .flow-line::after { background: linear-gradient(180deg, transparent, var(--paper), transparent) no-repeat; background-size: 100% 22%; animation-name: flow-pulse-y; }
 }
-@media (prefers-reduced-motion: reduce) { .replay-button { display: none; } }
-
 /* Visual pass: short statements, icon rows and the looping hero example. */
 :root { --pass-on-night: oklch(0.87 0.08 165); }
 .hero { align-items: center; padding-block: 84px 80px; }
