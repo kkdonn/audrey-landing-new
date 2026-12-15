@@ -1,7 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Bot, CircleSlash, FileSearch, FolderCheck, Hand, Highlighter, History, Layers, ListChecks, Milestone, Scale, Timer, UserCheck, Users } from "lucide-react";
 import { useEffect, useState, type CSSProperties } from "react";
-import { FindingBoard, FlowRail, HeroSequence } from "@/components/audri-sequences";
+import { FlowRail, HeroSequence } from "@/components/audri-sequences";
+import { ProductShot, productShots } from "@/components/product-shot";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -109,8 +110,13 @@ function Index() {
         </section>
         <section id="how-it-works" className="section how-section" aria-labelledby="how-title">
           <div className="container">
-            <div className="section-heading" data-reveal><div><p className="eyebrow">HOW IT WORKS</p><h2 id="how-title">Your standards.<br />A clearer path through testing.</h2></div></div>
-            <FlowRail />
+            <div className="product-split how-product">
+              <div>
+                <div className="section-heading" data-reveal><div><p className="eyebrow">HOW IT WORKS</p><h2 id="how-title">Your standards.<br />A clearer path through testing.</h2></div></div>
+                <FlowRail />
+              </div>
+              <ProductShot {...productShots.ruleset} />
+            </div>
             <p className="roadmap-strip" data-reveal><Milestone size={22} strokeWidth={1.6} /><span>AudRI works on closed files after the fact. A person confirms each finding. Checking at decision time is our next build, scoped with design partners.</span></p>
           </div>
         </section>
@@ -123,10 +129,12 @@ function Index() {
         <section id="findings" className="section findings-section" aria-labelledby="finding-title">
           <div className="container">
             <div className="finding-head" data-reveal><p className="eyebrow">WHAT A FINDING LOOKS LIKE</p><h2 id="finding-title">Not just a result.<br />The reasoning behind it.</h2><p>One rule, two closed files, and why each result came out the way it did.</p></div>
-            <div data-reveal style={delay(120)}><FindingBoard /></div>
+            <div className="finding-shot" data-reveal style={delay(120)}>
+              <ProductShot {...productShots.validation} />
+            </div>
           </div>
         </section>
-        <section id="pilot" className="section pilot-section" aria-labelledby="pilot-title"><div className="container pilot-inner" data-reveal><p className="eyebrow">BUILD WITH US</p><h2 id="pilot-title">A pilot on your files.<br />A target we set together.</h2><p className="pilot-copy">Design partner pilot: in 60 days on your own closed claims, we show your team auditing more files in fewer hours per file. We set the target together at kickoff, and we work with you until you reach it.</p><a className="button button-light" href={email}>Request a design partner pilot <ArrowUpRight size={17} /></a><p className="pilot-note">Start with a 30-minute conversation. We will tell you plainly whether a pilot makes sense.</p></div></section>
+        <section id="pilot" className="section pilot-section" aria-labelledby="pilot-title"><div className="container product-split pilot-layout"><div className="pilot-inner" data-reveal><p className="eyebrow">BUILD WITH US</p><h2 id="pilot-title">A pilot on your files.<br />A target we set together.</h2><p className="pilot-copy">Design partner pilot: in 60 days on your own closed claims, we show your team auditing more files in fewer hours per file. We set the target together at kickoff, and we work with you until you reach it.</p><a className="button button-light" href={email}>Request a design partner pilot <ArrowUpRight size={17} /></a><p className="pilot-note">Start with a 30-minute conversation. We will tell you plainly whether a pilot makes sense.</p></div><ProductShot {...productShots.pilot} /></div></section>
         <section className="container section founder-section" aria-labelledby="founder-title">
           <div data-reveal><p className="eyebrow">THE FOUNDER</p><h2 id="founder-title">Built by someone who has spent 25 years in enterprise documents.</h2></div>
           <div className="founder-profile" data-reveal style={delay(120)}><div className="initials" aria-hidden="true">KK</div><div><h3>Keshav Koratkar</h3><span className="founder-role">Founder, AudRI</span><p>25 years in enterprise document management: Documentum, DocuSign, Box, Gilead. Author of <em>Products Are Stories.</em></p><p className="founder-ask">We are looking for a small number of US carriers and MGAs to build this with.</p><a className="text-link" href="https://www.linkedin.com/in/keshavkoratkar/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <ArrowUpRight size={16} /></a></div></div>

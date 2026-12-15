@@ -3,7 +3,7 @@
 // Outside Lovable, Nitro must target Vercel in production and a Node server locally.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
-const onVercel = process.env.VERCEL === "1";
+const onVercel = process.env["VERCEL"] === "1";
 
 export default defineConfig({
   tanstackStart: {
